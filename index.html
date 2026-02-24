@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog Lovers Paradise</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fef6e4;
+      color: #333;
+    }
+    header {
+      background-color: #ff8ba7;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #ffc6c7;
+      padding: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff8ba7;
+    }
+    .hero {
+      text-align: center;
+      padding: 40px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      height: 200px;
+      object-fit: cover;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #ff8ba7;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🐶 Dog Lovers Paradise</h1>
+  <p>Your happy place for all things dogs!</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#about">About</a>
+</nav>
+
+<section class="hero">
+  <h2>Welcome Dog Lovers!</h2>
+  <p>Explore adorable dogs and celebrate your love for furry friends.</p>
+</section>
+
+<section id="gallery" class="gallery">
+  <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="Dog 1">
+  <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22" alt="Dog 2">
+  <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8" alt="Dog 3">
+  <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0" alt="Dog 4">
+  <img src="https://images.unsplash.com/photo-1494256997604-768d1f608cac" alt="Dog 5">
+  <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d" alt="Dog 6">
+  <img src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2" alt="Dog 7">
+  <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="Dog 8">
+</section>
+
+<section class="hero">
+  <h2>😂 Dog Memes</h2>
+  <p>Because dogs are not just cute—they're hilarious too!</p>
+</section>
+
+<section class="gallery">
+  <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e" alt="Funny Dog 1">
+  <img src="https://images.unsplash.com/photo-1568572933382-74d440642117" alt="Funny Dog 2">
+  <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b" alt="Funny Dog 3">
+  <img src="https://images.unsplash.com/photo-1552053831-71594a27632d" alt="Funny Dog 4">
+</section>
+
+<section id="about" class="hero">
+  <h2>About This Site</h2>
+  <p>This website is dedicated to dog lovers everywhere. Share joy, cuteness, and wagging tails!</p>
+</section>
+
+<footer>
+  <p>Made with ❤️ for dog lovers</p>
+<section class="hero">
+  <h2>🎲 Random Dog Meme</h2>
+  <p>Click the button to see a random funny dog!</p>
+  <button onclick="showRandomMeme()" style="padding:10px 20px; font-size:16px; border:none; border-radius:8px; background-color:#ff8ba7; color:white; cursor:pointer;">Show Random Meme</button>
+  <div style="margin-top:20px;">
+    <img id="randomMeme" src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e" style="max-width:300px; border-radius:12px;">
+  </div>
+</section>
+
+<script>
+  const memes = [
+    "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e",
+    "https://images.unsplash.com/photo-1568572933382-74d440642117",
+    "https://images.unsplash.com/photo-1548199973-03cce0bbc87b",
+    "https://images.unsplash.com/photo-1552053831-71594a27632d",
+    "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2",
+    "https://images.unsplash.com/photo-1518717758536-85ae29035b6d"
+  ];
+
+  function showRandomMeme() {
+    const randomIndex = Math.floor(Math.random() * memes.length);
+    document.getElementById("randomMeme").src = memes[randomIndex];
+  }
+</script>
+
+<footer>
+  <p>Made with ❤️ for dog lovers</p>
+</footer>
+
+</body>
+</html>
